@@ -35,3 +35,7 @@ if(NOT has_parent)
    set(DLIB_IN_PROJECT_BUILD false)
 endif()
 add_subdirectory(dlib)
+
+# Add test executable for issue #2829
+add_executable(test_issue_2829 test_issue_2829.cpp)
+target_link_libraries(test_issue_2829 dlib::dlib)
